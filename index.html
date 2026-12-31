@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffe9f3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="라마몬스">
+<meta name="description" content="은서가 그린 100% 오리지널 캐릭터 세계관 라마몬스 (Lamamons) 공식 홈 — 스티커북, 움직이는 그림책, 오프닝 MV·테마송, 캐릭터 도감 11종, 실물 인쇄 키트.">
+<title>라마몬스 (Lamamons) · 공식 홈</title>
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  color:#5b4668;
+  line-height:1.55;
+  background:
+    radial-gradient(900px 520px at 6% -6%, #ffe3f1 0%, rgba(255,227,241,0) 62%),
+    radial-gradient(800px 500px at 100% 0%, #e1f1ff 0%, rgba(225,241,255,0) 60%),
+    radial-gradient(800px 560px at 50% 104%, #e2f9e9 0%, rgba(226,249,233,0) 62%),
+    #fffaf4;
+  overflow-x:hidden;
+  overflow-x:clip;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+img,video,audio{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+button{font:inherit}
+
+/* ---------- 상단 바 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:30;
+  padding-top:env(safe-area-inset-top,0px);
+  background:rgba(255,250,245,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1.5px solid rgba(255,203,228,.55);
+}
+.topbar-in{
+  max-width:1120px;margin:0 auto;
+  display:flex;align-items:center;gap:10px;
+  padding:9px max(16px,env(safe-area-inset-right)) 9px max(16px,env(safe-area-inset-left));
+  min-height:54px;
+}
+.brand{display:flex;align-items:center;gap:8px;flex:0 0 auto;min-width:0}
+.brand img{width:36px;height:36px;border-radius:12px;box-shadow:0 3px 10px rgba(220,140,190,.3)}
+.brand b{font-size:1.02rem;font-weight:900;letter-spacing:-.4px;color:#6a3a80;white-space:nowrap}
+.brand b em{font-style:normal;color:#e0568f}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto;flex:0 0 auto}
+.nav a{
+  font-size:.86rem;font-weight:800;color:#7a5a8c;
+  padding:7px 12px;border-radius:999px;white-space:nowrap;
+  transition:background .15s ease,color .15s ease;
+}
+.nav a:hover{background:#ffe8f3;color:#c93f7f}
+@media (max-width:820px){ .nav{display:none} }
+
+/* ---------- 공통 레이아웃 ---------- */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
+section{scroll-margin-top:78px}
+.sec{padding:34px 0 8px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sec-title{display:flex;align-items:center;gap:9px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:900;letter-spacing:-.6px;color:#5d3875}
+.sec-title .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#ff9dc4,#b497ff);flex:0 0 auto}
+.sec-sub{font-size:.9rem;color:#9279a2;font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:800;padding:4px 11px;border-radius:999px;background:#fff;border:1.5px solid #ffd9ea;color:#c2538b;white-space:nowrap}
+
+/* ---------- 히어로 ---------- */
+.hero{position:relative;padding:26px 0 8px;text-align:center;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:0;pointer-events:none}
+.hero::before{width:260px;height:260px;left:-110px;top:40px;background:radial-gradient(circle at 35% 35%,#ffd6ea,rgba(255,214,234,0))}
+.hero::after{width:300px;height:300px;right:-130px;top:120px;background:radial-gradient(circle at 60% 40%,#d4ecff,rgba(212,236,255,0))}
+.hero > *{position:relative;z-index:1}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:.8rem;font-weight:900;letter-spacing:.2px;color:#c0538d;
+  background:#fff;border:2px solid #ffe1ee;border-radius:999px;padding:6px 14px;
+  box-shadow:0 4px 14px rgba(230,150,200,.16);
+}
+.hero h1{
+  margin-top:14px;
+  font-size:clamp(2.05rem,6.2vw,3.9rem);
+  line-height:1.12;letter-spacing:-2px;font-weight:900;
+  background:linear-gradient(100deg,#ff6fa5 0%,#b27bff 52%,#5aa7ff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(255,255,255,.9));
+}
+.hero-sub{
+  margin-top:10px;font-size:clamp(.98rem,2.2vw,1.16rem);font-weight:800;color:#7d5f92;
+}
+.hero-sub .hl{color:#e0568f}
+.hero-poster{
+  margin:20px auto 0;max-width:900px;
+  border-radius:28px;padding:7px;background:#fff;
+  box-shadow:0 18px 44px rgba(190,130,200,.26), 0 3px 0 #ffe0ee;
+}
+.hero-poster img{width:100%;height:auto;border-radius:22px;aspect-ratio:16/9;object-fit:cover}
+.hero-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.hero-tags .pill{font-size:.8rem;padding:6px 13px;border-color:#fff;background:rgba(255,255,255,.85);color:#7a5a8c;box-shadow:0 3px 10px rgba(190,150,210,.16)}
+
+/* ---------- 앱 카드 ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:760px){ .cards{grid-template-columns:minmax(0,1fr)} }
+.app-card{
+  position:relative;display:flex;flex-direction:column;gap:10px;
+  padding:20px 20px 18px;border-radius:26px;background:#fff;
+  border:2.5px solid #fff;
+  box-shadow:0 10px 26px rgba(180,140,200,.16);
+  transition:transform .16s ease, box-shadow .16s ease;
+  overflow:hidden;min-width:0;
+}
+.app-card::before{
+  content:"";position:absolute;inset:0;border-radius:23px;pointer-events:none;
+  background:linear-gradient(150deg,var(--c1,#ffe8f3),var(--c2,#e8f3ff));opacity:.55;
+}
+.app-card > *{position:relative}
+a.app-card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(180,140,200,.24)}
+a.app-card:active{transform:scale(.985)}
+.app-ico{
+  width:56px;height:56px;border-radius:19px;display:grid;place-items:center;font-size:29px;
+  background:#fff;box-shadow:0 5px 14px rgba(180,130,200,.2);
+}
+.app-card h3{font-size:1.12rem;font-weight:900;color:#5d3875;letter-spacing:-.4px}
+.app-card p{font-size:.92rem;color:#7f6692;font-weight:700}
+.app-cta{
+  margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  align-self:flex-start;
+  font-weight:900;font-size:.94rem;color:#fff;
+  padding:11px 18px;border-radius:999px;
+  background:linear-gradient(135deg,#ff8bb6,#ff6fa5);
+  box-shadow:0 4px 0 #e2528c;
+}
+.app-card.ext .app-cta{background:linear-gradient(135deg,#9d8bff,#7d9dff);box-shadow:0 4px 0 #5f74d8}
+.app-card.soon{opacity:.92}
+.app-card.soon::before{background:linear-gradient(150deg,#efeaf4,#e5e9f2);opacity:.9}
+.app-card.soon .app-ico{filter:grayscale(.25)}
+.app-card.soon .app-cta{background:#efe9f4;color:#8a7a99;box-shadow:0 4px 0 #e2dcec}
+.soon-badge{position:absolute;top:16px;right:16px;font-size:.72rem;font-weight:900;background:#6a4a80;color:#fff;padding:3px 9px;border-radius:999px}
+
+/* ---------- MV · 테마송 ---------- */
+.mv-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;align-items:start}
+@media (max-width:860px){ .mv-grid{grid-template-columns:minmax(0,1fr)} }
+.panel{
+  background:#fff;border-radius:26px;padding:14px;
+  box-shadow:0 10px 26px rgba(180,140,200,.14);min-width:0;
+}
+.panel video{width:100%;aspect-ratio:16/9;border-radius:18px;background:#1c1226;object-fit:contain}
+.panel h3{font-size:1.04rem;font-weight:900;color:#5d3875;margin:4px 2px 8px;display:flex;align-items:center;gap:7px}
+.panel h3 small{font-size:.78rem;font-weight:800;color:#a68bb8}
+.song-box{display:flex;flex-direction:column;gap:8px;min-width:0}
+.song-box audio{width:100%;height:48px;border-radius:999px}
+.lyrics{margin-top:6px;border-radius:18px;background:#fff7fb;border:1.5px solid #ffe1ee;overflow:hidden}
+.lyrics summary{
+  cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:12px 15px;font-weight:900;color:#c2538b;font-size:.95rem;user-select:none;
+}
+.lyrics summary::-webkit-details-marker{display:none}
+.lyrics summary .chev{transition:transform .2s ease;font-size:.8rem;color:#e08ab2}
+.lyrics[open] summary .chev{transform:rotate(180deg)}
+.lyrics pre{
+  margin:0;padding:2px 16px 16px;white-space:pre-wrap;word-break:keep-all;
+  font-family:inherit;font-size:.9rem;line-height:1.75;color:#6b4e7e;font-weight:700;
+}
+.mv-note{font-size:.82rem;color:#a18ab2;font-weight:700;padding:0 4px}
+
+/* ---------- 캐릭터 도감 ---------- */
+.morph-banner{
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  background:linear-gradient(120deg,#e3f1ff,#ece4ff);
+  border:2px dashed #b9c9ff;border-radius:18px;
+  padding:10px 14px;margin-bottom:14px;
+  font-weight:900;color:#5b4a9c;font-size:.93rem;
+}
+.morph-banner .bolt{font-size:1.1rem}
+.dex{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+@media (max-width:520px){ .dex{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px} }
+.char{
+  position:relative;border-radius:24px;padding:14px 10px 13px;text-align:center;
+  background:linear-gradient(165deg,var(--c1),var(--c2));
+  box-shadow:0 7px 18px rgba(180,140,200,.15), inset 0 0 0 2.5px rgba(255,255,255,.75);
+  min-width:0;
+}
+.char .no{position:absolute;top:9px;left:10px;font-size:.68rem;font-weight:900;color:#fff;background:rgba(120,80,150,.34);padding:2px 7px;border-radius:999px;letter-spacing:.3px}
+.char .pic{
+  width:84px;height:84px;margin:6px auto 8px;border-radius:50%;
+  background:radial-gradient(circle at 50% 42%,#fff 0%,rgba(255,255,255,.55) 100%);
+  display:grid;place-items:center;
+  box-shadow:0 4px 12px rgba(160,120,190,.15);
+}
+.char .pic img{width:74px;height:74px;object-fit:contain}
+.char h3{font-size:1rem;font-weight:900;color:#553271;letter-spacing:-.3px;line-height:1.25}
+.char p{font-size:.79rem;font-weight:700;color:#715785;margin-top:4px;line-height:1.42}
+.char .form-badge{
+  display:inline-flex;align-items:center;gap:3px;margin-top:7px;
+  font-size:.69rem;font-weight:900;padding:3px 9px;border-radius:999px;
+  white-space:nowrap;
+}
+.char .form-badge.bolt{background:#fffbdc;color:#a87900;border:1.5px solid #ffe47a}
+.char .form-badge.ghost{background:#efeaff;color:#6a4cc4;border:1.5px solid #cdbcff}
+@media (max-width:520px){
+  .char{padding:12px 7px 11px;border-radius:21px}
+  .char .pic{width:72px;height:72px}
+  .char .pic img{width:64px;height:64px}
+  .char h3{font-size:.94rem}
+  .char p{font-size:.75rem}
+}
+
+/* ---------- 인쇄 키트 ---------- */
+.kit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){ .kit-grid{grid-template-columns:minmax(0,1fr)} }
+.kit-card{
+  position:relative;display:flex;flex-direction:column;gap:8px;
+  background:#fff;border-radius:26px;padding:20px 18px 18px;
+  box-shadow:0 10px 26px rgba(180,140,200,.14);
+  border-top:7px solid var(--k,#ffb3d1);
+  transition:transform .16s ease, box-shadow .16s ease;
+  min-width:0;
+}
+.kit-card:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(180,140,200,.22)}
+.kit-card:active{transform:scale(.985)}
+.kit-no{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:42px;height:42px;border-radius:14px;font-weight:900;font-size:1rem;
+  color:#fff;background:var(--k,#ff9dc4);
+}
+.kit-card h3{font-size:1.02rem;font-weight:900;color:#5d3875;letter-spacing:-.3px;margin-top:2px}
+.kit-card p{font-size:.86rem;font-weight:700;color:#866e99}
+.kit-cta{
+  margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:6px;
+  font-weight:900;font-size:.92rem;color:#c6538c;
+}
+.kit-card:hover .kit-cta{color:#e0568f}
+.kit-tip{
+  margin-top:14px;display:flex;gap:8px;align-items:flex-start;
+  background:#fff;border-radius:18px;padding:12px 15px;
+  font-size:.84rem;font-weight:700;color:#8a729c;box-shadow:0 6px 16px rgba(180,140,200,.1);
+}
+
+/* ---------- 푸터 ---------- */
+footer{
+  margin-top:44px;padding:24px max(16px,env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left));
+  text-align:center;font-size:.86rem;font-weight:800;color:#9b83ad;
+  border-top:1.5px dashed #ffdcea;background:rgba(255,255,255,.5);
+}
+.foot-stars{font-size:1rem;letter-spacing:6px;margin-bottom:6px;color:#ffb0d0}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./" aria-label="라마몬스 홈">
+      <img src="./favicon.png" alt="" width="36" height="36">
+      <b>라마몬스 <em>Lamamons</em></b>
+    </a>
+    <nav class="nav" aria-label="바로가기">
+      <a href="#apps">앱·이야기</a>
+      <a href="#mv">MV·테마송</a>
+      <a href="#characters">캐릭터 11종</a>
+      <a href="#kit">인쇄 키트</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 히어로 -->
+  <section class="hero wrap" aria-label="라마몬스 소개">
+    <span class="hero-eyebrow">🎈 라마몬스 공식 홈페이지</span>
+    <h1>라마몬스 (Lamamons)</h1>
+    <p class="hero-sub"><span class="hl">은서가 그린 100% 오리지널 캐릭터 세계관</span></p>
+    <div class="hero-poster">
+      <img src="./media/lamamons_opening_poster.png" alt="무지개 하늘 아래 모인 라마몬스 11종 친구들" width="1920" height="1080" decoding="async">
+    </div>
+    <div class="hero-tags">
+      <span class="pill">🌈 캐릭터 11종</span>
+      <span class="pill">🎵 테마송 + 오프닝 MV</span>
+      <span class="pill">📖 8개국어 그림책</span>
+      <span class="pill">🖨️ 실물 인쇄 키트</span>
+    </div>
+  </section>
+
+  <!-- 앱 · 이야기 -->
+  <section id="apps" class="sec wrap">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="dot"></span>앱 · 이야기 바로가기</h2>
+      <span class="sec-sub">놀고, 읽고, 따라 불러요!</span>
+    </div>
+    <div class="cards">
+      <a class="app-card" href="./stickerbook/" style="--c1:#ffe6f3;--c2:#fff0dc">
+        <span class="app-ico">🃏</span>
+        <h3>라마몬스 스티커북</h3>
+        <p>배경 3종 · 찌릿이↔귀신 변신 · 사진 저장!</p>
+        <span class="app-cta">스티커북 열기 →</span>
+      </a>
+      <a class="app-card" href="./book1/" style="--c1:#e6f1ff;--c2:#f1e8ff">
+        <span class="app-ico">📖</span>
+        <h3>1호 움직이는 그림책 (8개국어)</h3>
+        <p>한·영·중·스·프·독·러·일 + 읽어주기!</p>
+        <span class="app-cta">그림책 열기 →</span>
+      </a>
+      <a class="app-card ext" href="https://cc1825.github.io/kidsyoga/" target="_blank" rel="noopener" style="--c1:#e8f8ee;--c2:#e2f2ff">
+        <span class="app-ico">🧚</span>
+        <h3>별빛 요정 요가에서 만나기</h3>
+        <p>라마몬스 친구들을 요가 앱에서도 만나요!</p>
+        <span class="app-cta">요가 앱으로 ↗</span>
+      </a>
+      <div class="app-card soon" style="--c1:#efeaf4;--c2:#e5e9f2" aria-disabled="true">
+        <span class="soon-badge">준비 중</span>
+        <span class="app-ico">📝</span>
+        <h3>글쓰기·독서논술 공부 앱</h3>
+        <p>준비 중 (블랙 라마몬스 곧 합류!)</p>
+        <span class="app-cta">곧 만나요 ✨</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오프닝 MV & 테마송 -->
+  <section id="mv" class="sec wrap">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="dot"></span>오프닝 MV &amp; 테마송</h2>
+      <span class="sec-sub">라마몬스 테마송 《라마몬스》</span>
+    </div>
+    <div class="mv-grid">
+      <div class="panel">
+        <h3>🎬 미니 오프닝 MV <small>15초</small></h3>
+        <video controls playsinline preload="metadata" poster="./media/lamamons_opening_poster.png" aria-label="라마몬스 미니 오프닝 MV">
+          <source src="./media/lamamons_mini_mv.mp4" type="video/mp4">
+          브라우저가 동영상을 지원하지 않아요.
+        </video>
+      </div>
+      <div class="panel song-box">
+        <h3>🎵 테마송 《라마몬스》</h3>
+        <audio controls preload="none" src="./media/lamamons_theme_song.mp3" aria-label="라마몬스 테마송"></audio>
+        <p class="mv-note">미니 오프닝 영상에는 [Chorus] 6줄 전체(24.7초~39.8초)가 실려 있어요.</p>
+        <details class="lyrics">
+          <summary>가사 보기 <span class="chev">▼</span></summary>
+          <pre>라마몬스 (Lamamons) — 테마송 《라마몬스》 가사
+
+[Verse 1]
+반짝반짝 파스텔 하늘 아래
+라마몬스 친구들 모여 왔어요
+핑크의 초승달 요술봉 반짝
+Kelly 노란 모자 씩씩하게
+사랑이 하트 풍선 활짝 띄우고
+스마일링 해님처럼 방긋방긋
+꿈꿈이 수면모자 꾸벅꾸벅
+찌릿이 번개 번쩍 귀신으로 뿅!
+
+[Chorus]
+라마몬스 라마몬스 우리는 하나
+감동이 뭉클 스파링 불꽃 활활
+변변이 파란 리본 살랑살랑
+만이니 수박 한 입 달콤달콤
+라마몬스 라마몬스 함께해요
+사랑 가득 마법 나라 라마몬스!
+
+※ 미니 오프닝 영상(lamamons_mini_mv.mp4, 15초)에는 [Chorus] 6줄 전체(테마송 24.7초~39.8초)가 실려 있어요.</pre>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 캐릭터 도감 -->
+  <section id="characters" class="sec wrap">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="dot"></span>라마몬스 친구들 11종 도감</h2>
+      <span class="sec-sub">모두 다 반짝반짝 매력쟁이!</span>
+    </div>
+    <div class="morph-banner">
+      <span class="bolt">⚡</span>
+      <span>변신 배지 · 찌릿이 ↔ 찌릿이 (귀신)</span>
+      <span class="pill">번개 번쩍! → 뿅! 깜짝 귀신 변신</span>
+    </div>
+    <div class="dex">
+      <article class="char" style="--c1:#fff5cf;--c2:#d9f6d0">
+        <span class="no">01</span>
+        <div class="pic"><img src="./assets/stickers/lama2_01_kelly.png" alt="Kelly" width="74" height="74" loading="eager" decoding="async"></div>
+        <h3>Kelly</h3>
+        <p>밝고 씩씩한 모험가! 노란 모자 모험 대장</p>
+      </article>
+      <article class="char" style="--c1:#ffe3f0;--c2:#ffeac8">
+        <span class="no">02</span>
+        <div class="pic"><img src="./assets/stickers/lama2_02_pink.png" alt="핑크" width="74" height="74" loading="eager" decoding="async"></div>
+        <h3>핑크</h3>
+        <p>초승달 요술봉을 든 마법소녀 리더</p>
+      </article>
+      <article class="char" style="--c1:#e3ecff;--c2:#f0e4ff">
+        <span class="no">03</span>
+        <div class="pic"><img src="./assets/stickers/lama2_03_byeonbyeona.png" alt="변변이" width="74" height="74" decoding="async"></div>
+        <h3>변변이</h3>
+        <p>시크한 척하지만 누구보다 다정한 파란 리본 친구</p>
+      </article>
+      <article class="char" style="--c1:#ffe4ee;--c2:#ffd9e4">
+        <span class="no">04</span>
+        <div class="pic"><img src="./assets/stickers/lama2_04_sarang.png" alt="사랑이" width="74" height="74" decoding="async"></div>
+        <h3>사랑이</h3>
+        <p>하트 풍선을 나눠 주는 왕관 요정</p>
+      </article>
+      <article class="char" style="--c1:#fff3c4;--c2:#ffe3c9">
+        <span class="no">05</span>
+        <div class="pic"><img src="./assets/stickers/lama2_05_smiling.png" alt="스마일링" width="74" height="74" decoding="async"></div>
+        <h3>스마일링</h3>
+        <p>작은 해와 함께 웃는 에너지 요정</p>
+      </article>
+      <article class="char" style="--c1:#ece2ff;--c2:#ffe3f4">
+        <span class="no">06</span>
+        <div class="pic"><img src="./assets/stickers/lama2_06_kkumkkum.png" alt="꿈꿈이" width="74" height="74" decoding="async"></div>
+        <h3>꿈꿈이</h3>
+        <p>수면모자를 쓰고 달콤한 꿈을 꾸는 요정</p>
+      </article>
+      <article class="char" style="--c1:#dff1ff;--c2:#e6e0ff">
+        <span class="no">07</span>
+        <div class="pic"><img src="./assets/stickers/lama2_07_jjirit.png" alt="찌릿이" width="74" height="74" decoding="async"></div>
+        <h3>찌릿이</h3>
+        <p>반짝 번개 아이디어를 내는 파란 요정</p>
+        <span class="form-badge bolt">⚡ 번개 폼</span>
+      </article>
+      <article class="char" style="--c1:#e7f4ff;--c2:#e4e1ff">
+        <span class="no">08</span>
+        <div class="pic"><img src="./assets/stickers/lama2_08_jjirit_ghost.png" alt="찌릿이 (귀신)" width="74" height="74" decoding="async"></div>
+        <h3>찌릿이 (귀신)</h3>
+        <p>찌릿이가 변신한 장난꾸러기 귀신 폼!</p>
+        <span class="form-badge ghost">👻 귀신 폼 · 변신!</span>
+      </article>
+      <article class="char" style="--c1:#ffe4dd;--c2:#ffe0ea">
+        <span class="no">09</span>
+        <div class="pic"><img src="./assets/stickers/lama2_09_gamdong.png" alt="감동이" width="74" height="74" decoding="async"></div>
+        <h3>감동이</h3>
+        <p>작은 일에도 반짝 울컥하는 따뜻한 요정</p>
+      </article>
+      <article class="char" style="--c1:#ffd9c9;--c2:#ffe9b8">
+        <span class="no">10</span>
+        <div class="pic"><img src="./assets/stickers/lama2_10_sparring.png" alt="스파링" width="74" height="74" decoding="async"></div>
+        <h3>스파링</h3>
+        <p>불꽃처럼 열정 넘치는 응원 요정</p>
+      </article>
+      <article class="char" style="--c1:#dff7d6;--c2:#fff0c2">
+        <span class="no">11</span>
+        <div class="pic"><img src="./assets/stickers/lama2_11_matyi.png" alt="만이니" width="74" height="74" decoding="async"></div>
+        <h3>만이니</h3>
+        <p>달콤한 수박을 좋아하는 상큼 요정</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 실물 인쇄 키트 -->
+  <section id="kit" class="sec wrap">
+    <div class="sec-head">
+      <h2 class="sec-title"><span class="dot"></span>실물 인쇄 키트 PDF (3종)</h2>
+      <span class="sec-sub">집에서 A4로 바로 인쇄해 즐겨요!</span>
+    </div>
+    <div class="kit-grid">
+      <a class="kit-card" href="./kit/01_라마몬스_실물_스티커판_A4.pdf" download style="--k:#ff9dc4">
+        <span class="kit-no">01</span>
+        <h3>실물 스티커 판 A4</h3>
+        <p>큼직한 스티커 11종 + 미니 원형 스티커 22개 + 이름표 스티커 · 2쪽</p>
+        <span class="kit-cta">PDF 내려받기 ↓</span>
+      </a>
+      <a class="kit-card" href="./kit/02_라마몬스_캐릭터_도감카드_A4.pdf" download style="--k:#b79bff">
+        <span class="kit-no">02</span>
+        <h3>캐릭터 도감 카드 A4</h3>
+        <p>도감 카드 11종 + 표지 카드 1장 · 이름·성격·필살기·별표 · 2쪽</p>
+        <span class="kit-cta">PDF 내려받기 ↓</span>
+      </a>
+      <a class="kit-card" href="./kit/03_라마몬스_메모리카드_보드게임_A4.pdf" download style="--k:#7fd6b0">
+        <span class="kit-no">03</span>
+        <h3>메모리 카드 · 가족 보드게임 A4</h3>
+        <p>짝맞추기 메모리 카드 22장 + 주사위 보드게임 판 + 말·주사위 · 4쪽</p>
+        <span class="kit-cta">PDF 내려받기 ↓</span>
+      </a>
+    </div>
+    <p class="kit-tip">🖨️ <span>인쇄 팁: A4 · 100% 실제 크기(배율 없음)로 인쇄하면 스티커 판과 카드가 딱 맞아요. 점선을 따라 자르고 접어서 즐겨요!</span></p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-stars">🌈 ✨ 🌸 ✨ 🌈</div>
+  <div>은서가 그린 오리지널 캐릭터 세계관 · 라마몬스</div>
+</footer>
+
+</body>
+</html>
